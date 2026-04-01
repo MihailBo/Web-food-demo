@@ -1,0 +1,53 @@
+
+body{
+    background-color: navajowhite;
+}
+#main{
+    display : flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+#header{
+    color: brown;
+    display: flex;
+    justify-content: space-between;
+    border: 3px solid black;
+
+
+}
+#logo{
+   width: 250px;
+    height: auto;
+}
+.box{
+    font-size: 100px;
+    display: flex;
+    align-items: center;
+
+}
+.links{
+    color: brown;
+    text-decoration: none;
+}
+.links:hover{
+    text-decoration: underline;
+}
+#NameOf{
+    font-size: 100px;
+}
+#products{
+    display: flex;
+    justify-content: space-around;
+
+}
+.product{
+    width: 700px;
+    height: 700px;
+    border: 3px solid black;
+    font-size: 50px;
+    color : brown;
+}
+.pictureOfItem{
+    width: 550px;
+    height: auto;
+}
